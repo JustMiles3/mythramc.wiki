@@ -38,5 +38,5 @@ Use `/claim` to enter 2D claim mode:
 - Use `/abandon` to delete it
 
 ## Protection Settings
-- Mob griefing is disabled (no creeper holes)
-- TNT, End Crystals, and Respawn Anchors are disabled
+- TNT, End Crystals, and Respawn Anchors are disabled/nerfed heavily
+- you may also use `/trust` `/untrust` and `/banfromclaim` to manage access to your claims
