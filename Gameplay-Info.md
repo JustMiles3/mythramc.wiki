@@ -14,8 +14,9 @@ Loot chests in structures are **per-player**, meaning each player gets their own
 When you die, a grave is created:
 - **Right Click** – Open your death inventory
 - **Sneak + Right Click** – Instantly retrieve all items
+- Graves have a 2 minute protection period where only the owner can interact with them
 
-⚠️ Retrieving all items spawns a zombie with your player head.
+⚠️ Retrieving all items/taking all items out your grave spawns a zombie with your player head.
 
 ## Mobs
 - Mobs have levels that scale slightly with your **Power Level**
