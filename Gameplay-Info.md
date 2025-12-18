@@ -22,3 +22,21 @@ When you die, a grave is created:
 - Mobs have levels that scale slightly with your **Power Level**
 - Power Level is the sum of all your skill levels
 - Creepers are unable to break blocks 
+
+# Claims & Protection
+
+## Land Claims
+Use `/claim` to enter 2D claim mode:
+1. Right Click two corners to select land
+2. Use `/claim` again to exit claim mode
+
+- Maximum claim size: **800 blocks total**
+- Claims extend from **bedrock to build limit**
+
+## Removing Claims
+- Stand inside your claim
+- Use `/abandon` to delete it
+
+## Protection Settings
+- Mob griefing is disabled (no creeper holes)
+- TNT, End Crystals, and Respawn Anchors are disabled
